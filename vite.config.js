@@ -4,5 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  host: '192.168.1.6',
   plugins: [react(), tailwindcss()],
 })
